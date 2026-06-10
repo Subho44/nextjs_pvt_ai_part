@@ -1,0 +1,1 @@
+# nextjs_pvt_ai_part
